@@ -12,3 +12,4 @@ Click on small magnifier next to History section to configure filter functions.
 
 Check "Display attribute changes" checkbox and close.
 
+![image](https://user-images.githubusercontent.com/19774902/71315069-09980800-2455-11ea-8f6d-2bd426090f03.png)
